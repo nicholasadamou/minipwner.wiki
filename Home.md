@@ -21,5 +21,5 @@ Basic Penetration Test Preparation
 6. Use an SSH client (such as `PuTTY`) to access the MiniPwner @ `192.168.1.1` on port `22`.
 7. Login as `root`, password `minipwner`.
 
-Please **Note**: *I strongly recommend you set a new root password using `passwd`*
+Please **Note**: *I strongly recommend that you set a new `root` password using `passwd`*
 
