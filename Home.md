@@ -10,7 +10,7 @@ Getting Started
   * **Netmask**: `255.255.255.0`
   * Port 22 is open by default for `ssh` access
 
-Basic Pen Test Preparation/Getting Started
+Basic Penetration Test Preparation
 -------
 
 1. Insert the provided USB drive into the 3G port of the TP-Link
