@@ -3,7 +3,7 @@ What You'll Need
 
 * [TP-Link MR3040](https://www.amazon.com/2PJ0798-TL-MR3040-Wireless-Portable-Compatible/dp/B0088PPFP4)
 * [SanDisk 16GB USB drive](https://www.amazon.com/SanDisk-Cruzer-Low-Profile-Drive-SDCZ33-016G-B35/dp/B005FYNSZA/ref=sr_1_1?s=electronics&ie=UTF8&qid=1525522406&sr=1-1&keywords=sandisk+cruzer+fit+16gb) (or equivalent)
-* MiniPwner Overlay - found [here](https://github.com/nicholasadamou/minipwner)
+* MiniPwner Overlay - found [here](https://raw.githubusercontent.com/nicholasadamou/minipwner/master/OVERLAY/minipwner-overlay_2.0.0.tar)
 
 Format USB Drive
 -------
@@ -16,7 +16,7 @@ Format USB Drive
 Install OpenWRT
 -------
 
-1. Download *OpenWRT Barrier Breaker* - found [here](https://raw.githubusercontent.com/nicholasadamou/minipwner/master/src/bin/openwrt-ar71xx-generic-tl-mr3040-v2-squashfs-factory.bin?token=AJo1sYoQIOibGQKPQaSckCgbT0qbAHm3ks5a7aEuwA%3D%3D).
+1. Download *OpenWRT Barrier Breaker* - found [here](https://raw.githubusercontent.com/nicholasadamou/minipwner/master/FIRMWARE/openwrt-ar71xx-generic-tl-mr3040-v2-squashfs-factory.bin).
 2. Boot your *TP-Link MR3040* and login at [http://192.168.0.1](http://192.168.0.1) (default credentials are admin/admin).
 3. Select *System Tools* and then *Firmware Upgrade*.
 4. Use the *Choose File* button to select the *OpenWRT Barrier Breaker* image.
