@@ -27,7 +27,7 @@ Install OpenWRT
 The Setup
 -------
 
-1. Telnet to the TP-Link at [192.168.1.1](192.168.1.1)
+1. Telnet to the TP-Link @ [192.168.1.1](192.168.1.1)
 2. Set a root password with the `passwd` command.
 3. **NOTE**: *You will need to get the TP-Link onto the Internet to download packages.*
 4. Install the following packages to enable USB support
