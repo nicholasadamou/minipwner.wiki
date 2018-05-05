@@ -12,7 +12,7 @@ If your MiniPwner gets “bricked” (you can’t login to it anymore because th
 
 2. Telnet into the TP-Link @ `192.168.1.1` using `PuTTY` if on PC. 
    * DHCP is disabled by default, so you will need to manually configure your PC's network card to a static IP of `192.168.1.2` or another IP in that subnet.
-3. Download the OpenWRT Barrier Breaker firmware image found [here](https://raw.githubusercontent.com/nicholasadamou/minipwner/master/src/bin/openwrt-ar71xx-generic-tl-mr3040-v2-squashfs-factory.bin?token=AJo1sYoQIOibGQKPQaSckCgbT0qbAHm3ks5a7aEuwA%3D%3D).
+3. Download the OpenWRT Barrier Breaker firmware image found [here](https://raw.githubusercontent.com/nicholasadamou/minipwner/master/FIRMWARE/openwrt-ar71xx-generic-tl-mr3040-v2-squashfs-factory.bin).
 4. Open `CMD.exe` and run the following command (this assumes `netcat` is installed): 
 
     `cat openwrt-ar71xx-generic-tl-mr3040-v2-squashfs-factory.bin | nc -l 3333`
