@@ -73,11 +73,5 @@ umount /tmp/cproot
 9. You now need to modifiy the `/etc/config/fstab` again, so it will boot off the USB drive.
 10. Reboot the TP-Link (and now it becomes a MiniPwner).
 11. Verify the USB drive is mounted correctly by issuing the `df -h` command.
-12. Run the following script to install the `MiniPwner Overlay`:
-```
-wget -O /tmp/minipwner.zip https://github.com/nicholasadamou/minipwner/archive/master.zip && \
-    unzip /tmp/minipwner.zip && \
-    cd /tmp/minipwner && \
-    bash src/setup.sh
-```
+12. Choose one of the two methods listed under [*Install*](https://github.com/nicholasadamou/minipwner#install) to install and configure the `MiniPwner Overlay`.
 13. Make sure the three position switch is in the middle position (WISP) and then reboot the MiniPwner
