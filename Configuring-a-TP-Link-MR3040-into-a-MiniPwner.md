@@ -16,7 +16,7 @@ Format USB Drive
 Install OpenWRT
 -------
 
-1. Download *OpenWRT Barrier Breaker*
+1. Download *OpenWRT Barrier Breaker* - found [here](https://raw.githubusercontent.com/nicholasadamou/minipwner/master/src/bin/openwrt-ar71xx-generic-tl-mr3040-v2-squashfs-factory.bin?token=AJo1sYoQIOibGQKPQaSckCgbT0qbAHm3ks5a7aEuwA%3D%3D).
 2. Boot your *TP-Link MR3040* and login at [http://192.168.0.1](http://192.168.0.1) (default credentials are admin/admin).
 3. Select *System Tools* and then *Firmware Upgrade*.
 4. Use the *Choose File* button to select the *OpenWRT Barrier Breaker* image.
