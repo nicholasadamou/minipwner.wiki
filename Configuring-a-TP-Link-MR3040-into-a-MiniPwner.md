@@ -78,6 +78,6 @@ umount /tmp/cproot
 wget -O /tmp/minipwner.zip https://github.com/nicholasadamou/minipwner/archive/master.zip && \
     unzip /tmp/minipwner.zip && \
     cd /tmp/minipwner && \
-    sh src/setup.sh
+    bash src/setup.sh
 ```
 13. Make sure the three position switch is in the middle position (WISP) and then reboot the MiniPwner
